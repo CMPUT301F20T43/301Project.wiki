@@ -7,3 +7,5 @@ Welcome to the 301Project wiki!
 * hhong1
 * bingran1
 
+[team.txt](https://github.com/CMPUT301F20T43/301Project/blob/master/doc/team.txt)
+
