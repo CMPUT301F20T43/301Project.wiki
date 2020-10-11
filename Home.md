@@ -12,4 +12,5 @@ Welcome to the 301Project wiki!
 * [Project Problem Description](https://github.com/CMPUT301F20T43/301Project/wiki/Project-Problem-Description)
 
 ## Project Part 2 Deliverables
+* [Product Backlog](https://github.com/CMPUT301F20T43/301Project/projects/1)
 
