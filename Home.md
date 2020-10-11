@@ -9,5 +9,5 @@ Welcome to the 301Project wiki!
 
 [team.txt](https://github.com/CMPUT301F20T43/301Project/blob/master/doc/team.txt)
 
-* [Project Problem Description](https://github.com/CMPUT301F20T43/301Project.wiki.git)
+* [Project Problem Description](https://github.com/CMPUT301F20T43/301Project/wiki/Project-Problem-Description)
 
