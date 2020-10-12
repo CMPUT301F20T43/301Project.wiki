@@ -8,6 +8,7 @@
 
 ### Ziwei Zhao (CCID: ziwei11)
 * Contributed Storyboard Sequences
+* Contributed to the UI Deigns
 
 
 ### Haoyang Hong (CCID: hhong1)
@@ -20,3 +21,4 @@
 ### Bingran Huang (CCID: bingran1)
 * Contributed to the UI
 * Contributed to product backlog
+* Created some of UI mockup descriptions
