@@ -1,6 +1,7 @@
 # Part 2
 ### Weixi Cheng (CCID: weixi)
 * Contributed to the UML
+* Worked on the home page of Wiki
 
 ### Yulong Zhou (CCID: yulong6)
 * Contributed to the UML
