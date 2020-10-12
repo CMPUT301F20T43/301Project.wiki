@@ -10,7 +10,7 @@
 ### Ziwei Zhao (CCID: ziwei11)
 * Contributed Storyboard Sequences
 * Contributed to the UI Deigns
-
+* Contributed to the UML
 
 ### Haoyang Hong (CCID: hhong1)
 * Contributed to the UI
