@@ -18,4 +18,3 @@
 
 ### Bingran Huang (CCID: bingran1)
 * Contributed to the UI
-* Created product backlog
