@@ -6,7 +6,7 @@
 * 
 
 ### Ziwei Zhao (CCID: ziwei11)
-* 
+* Created Storyboard Sequences
 
 
 ### Haoyang Hong (CCID: hhong1)
