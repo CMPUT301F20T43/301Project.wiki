@@ -13,6 +13,7 @@
 * Contributed to the UI
 * Created UI Designs
 * Created product backlog
+* Created some of UI mockup descriptions
 
 
 ### Bingran Huang (CCID: bingran1)
