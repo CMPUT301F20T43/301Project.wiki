@@ -13,6 +13,7 @@ Welcome to the 301Project wiki!
 
 ## Project Part 2 Deliverables
 * [Product Backlog](https://github.com/CMPUT301F20T43/301Project/projects/1)
+* [Work Distribution](https://github.com/CMPUT301F20T43/301Project/wiki/Work-Distribution)
 * [User Interface Mockups](https://github.com/CMPUT301F20T43/301Project/wiki/User-Interface-Mockups)
 * [Storyboard Sequences](https://github.com/CMPUT301F20T43/301Project/wiki/Storyboard-Sequences)
 * [Object-Oriented Analysis](https://github.com/CMPUT301F20T43/301Project/wiki/Object-Oriented-Analysis)
