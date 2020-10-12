@@ -10,7 +10,9 @@
 
 
 ### Haoyang Hong (CCID: hhong1)
-* Contributed to the general UI
+* Contributed to the UI
+* Created UI Designs
+* Created product backlog
 
 
 ### Bingran Huang (CCID: bingran1)
