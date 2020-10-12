@@ -1,9 +1,9 @@
 # Part 2
 ### Weixi Cheng (CCID: weixi)
-* 
+* Contributed to the UML
 
 ### Yulong Zhou (CCID: yulong6)
-* 
+* Contributed to the UML
 
 ### Ziwei Zhao (CCID: ziwei11)
 * Contributed Storyboard Sequences
