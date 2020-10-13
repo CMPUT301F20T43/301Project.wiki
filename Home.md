@@ -7,7 +7,7 @@
 * hhong1
 * bingran1
 
-[team.txt](https://github.com/CMPUT301F20T43/301Project/blob/master/doc/team.txt)
+* [TeamInformation](https://github.com/CMPUT301F20T43/301Project/blob/master/doc/team.txt)
 
 * [Project Problem Description](https://github.com/CMPUT301F20T43/301Project/wiki/Project-Problem-Description)
 
