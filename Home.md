@@ -7,8 +7,7 @@
 * hhong1
 * bingran1
 
-* [TeamInformation](https://github.com/CMPUT301F20T43/301Project/blob/master/doc/team.txt)
-
+* [Team Information](https://github.com/CMPUT301F20T43/301Project/blob/master/doc/team.txt)
 * [Project Problem Description](https://github.com/CMPUT301F20T43/301Project/wiki/Project-Problem-Description)
 
 ## Project Part 2 Deliverables
