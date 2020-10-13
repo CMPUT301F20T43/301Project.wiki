@@ -2,7 +2,7 @@
 ### Weixi Cheng (CCID: weixi)
 * Contributed to the UML
 * Created Storyboard Sequences
-* Worked on the home page of Wiki
+* Created the home page of Wiki
 
 ### Yulong Zhou (CCID: yulong6)
 * Contributed to the UML
