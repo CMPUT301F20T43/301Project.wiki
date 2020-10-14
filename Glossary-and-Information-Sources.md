@@ -8,10 +8,10 @@ On this page you will find any special terminology and reference sources for thi
 2. Borrower: A user who can borrow an available book by making a request for it
 
 * ### User Profile
-> A description of a user that gives useful information.
-1. User Name: 
-2. Profile Picture: 
-3. Contact Information: 
+> A description of the user that gives useful information.
+1. User Name: Name set by the user 
+2. Profile Picture: Avatar set by user
+3. Contact Information: Information filled in by the users which that can be used to contact them
 
 * ### Book
 > 
