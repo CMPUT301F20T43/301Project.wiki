@@ -22,10 +22,10 @@ On this page you will find any special terminology and reference sources for thi
 
 * ### Book Status
 > The condition of a book. 
-1. Requested: 
-2. Available: 
-3. Borrowed: 
-4. Accepted: 
+1. Requested: A book is asked by the borrower formally and politely from the owner
+2. Available: A book that can be borrowed
+3. Borrowed: A book is currently being borrowed by the borrower
+4. Accepted: The owner of the book has accepted the borrower's borrowing request, but the book has not been handed over
 
 * ### Owner Book List
 > Owner's main interface which shows the book list and functions of the application.
