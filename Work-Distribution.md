@@ -3,6 +3,7 @@
 * Contributed to the UML
 * Created Storyboard Sequences
 * Created the home page of Wiki
+* Worked on the Glossary
 
 ### Yulong Zhou (CCID: yulong6)
 * Contributed to the UML
