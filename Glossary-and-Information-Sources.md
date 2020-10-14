@@ -29,25 +29,31 @@ On this page you will find any special terminology and reference sources for thi
 
 * ### Owner Book List
 > Owner's main interface which shows the book list and functions of the application.
-1. Available List: 
-2. Requested List: 
-3. Borrowed List: 
-4. Accepted List: 
+1. Available List: A list of books of the owner that can be borrowed
+2. Requested List: A list of books of the owner that is currently being requested by the borrower
+3. Borrowed List: A list of books of the owner that is currently being borrowed by the borrower
+4. Accepted List: A list of books of the owner that the owner of the book has accepted the borrower's borrowing request, but the book has not been handed over
 
 * ### Borrower Book List
 > Borrower's main interface which shows the book list and functions of the application.
-1. Requested List: 
-2. Accepted List: 
-3. Borrowing List: 
+1. Requested List: A list of books that is currently being requested by the borrower
+2. Accepted List: A list of books that the owner of the book has accepted the borrower's borrowing request, but the book has not been handed over
+3. Borrowing List: A list of books that is currently being borrowed by the borrower
 
 * ### View
-> 
+> Interfaces of the application
 1. Home Page:
 2. Owner Login Page:
 3. Borrower Login Page:
 4. Owner Book List Page:
 5. Borrower Book List Page:
-6. Search for users Page:
+6. Add Book Page:
+7. Book Information Page:
+8. Scan Page
+9. Search for users Page:
+10. Edit User Profile Page:
+11. Notification Page: 
+12. Map Page: 
 
 * ### Process
 
