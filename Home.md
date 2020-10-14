@@ -19,3 +19,8 @@
 
 ## Project Part 3 Deliverables
 * [Work Distribution](https://github.com/CMPUT301F20T43/301Project/wiki/Work-Distribution)
+* [Object-Oriented Analysis](https://github.com/CMPUT301F20T43/301Project/wiki/UML-Class-Diagram)
+
+## Project Part 4 Deliverables
+* [Work Distribution](https://github.com/CMPUT301F20T43/301Project/wiki/Work-Distribution)
+* [Object-Oriented Analysis](https://github.com/CMPUT301F20T43/301Project/wiki/UML-Class-Diagram)
