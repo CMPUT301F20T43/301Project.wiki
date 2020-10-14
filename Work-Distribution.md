@@ -24,3 +24,42 @@
 * Contributed to the UI
 * Contributed to product backlog
 * Created some of UI mockup descriptions
+
+
+
+# Part 3
+### Weixi Cheng (CCID: weixi)
+* 
+
+### Yulong Zhou (CCID: yulong6)
+* 
+
+### Ziwei Zhao (CCID: ziwei11)
+* 
+
+### Haoyang Hong (CCID: hhong1)
+* 
+
+### Bingran Huang (CCID: bingran1)
+* 
+
+
+
+# Part 4
+### Weixi Cheng (CCID: weixi)
+* 
+
+### Yulong Zhou (CCID: yulong6)
+* 
+
+### Ziwei Zhao (CCID: ziwei11)
+* 
+
+### Haoyang Hong (CCID: hhong1)
+* 
+
+### Bingran Huang (CCID: bingran1)
+* 
+
+
+
