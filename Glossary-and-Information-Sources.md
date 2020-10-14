@@ -42,20 +42,21 @@ On this page you will find any special terminology and reference sources for thi
 
 * ### View
 > Interfaces of the application
-1. Home Page:
-2. Owner Login Page:
-3. Borrower Login Page:
-4. Owner Book List Page:
-5. Borrower Book List Page:
-6. Add Book Page:
-7. Book Information Page:
+1. Home Page
+2. Owner Login Page
+3. Borrower Login Page
+4. Owner Book List Page
+5. Borrower Book List Page
+6. Add Book Page
+7. Book Information Page
 8. Scan Page
-9. Search for users Page:
-10. Edit User Profile Page:
-11. Notification Page: 
-12. Map Page: 
+9. Search for users Page
+10. Edit User Profile Page
+11. Notification Page
+12. Map Page
 
 * ### Process
+
 
 
 ## Citations
