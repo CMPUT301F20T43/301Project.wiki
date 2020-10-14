@@ -21,21 +21,33 @@ On this page you will find any special terminology and reference sources for thi
 4. Description: A piece of writing or speech that says what the book is like
 
 * ### Book Status
-> 
+> The condition of a book. 
 1. Requested: 
 2. Available: 
 3. Borrowed: 
 4. Accepted: 
 
-* ### Owner List
+* ### Owner Book List
+> Owner's main interface which shows the book list and functions of the application.
+1. Available List: 
+2. Requested List: 
+3. Borrowed List: 
+4. Accepted List: 
 
-* ### Borrower List
+* ### Borrower Book List
+> Borrower's main interface which shows the book list and functions of the application.
+1. Requested List: 
+2. Accepted List: 
+3. Borrowing List: 
 
 * ### View
 > 
 1. Home Page:
 2. Owner Login Page:
 3. Borrower Login Page:
+4. Owner Book List Page:
+5. Borrower Book List Page:
+6. Search for users Page:
 
 * ### Process
 
