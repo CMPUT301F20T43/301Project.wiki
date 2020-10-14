@@ -8,7 +8,7 @@ On this page you will find any special terminology and reference sources for thi
 2. Borrower: A user who can borrow an available book by making a request for it
 
 * ### User Profile
-> 
+> A description of a user that gives useful information.
 1. User Name: 
 2. Profile Picture: 
 3. Contact Information: 
@@ -40,3 +40,6 @@ On this page you will find any special terminology and reference sources for thi
 
 * ### Process
 
+
+## Citations
+* Terminology Explanation: [Oxford Learners Dictionaries](https://www.oxfordlearnersdictionaries.com/)
