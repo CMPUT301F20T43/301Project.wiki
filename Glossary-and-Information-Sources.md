@@ -1,0 +1,10 @@
+## Introduction
+On this page you will find any special terminology and reference sources for this app.
+
+## Terminology
+* ### User 
+> Any person or organization who uses this application. In general, a user can be both an owner of their own books and a borrower of someone else's books.
+  1. Owner: A user who owns a book or books and accept a borrowing request
+  2. Borrower: A user who can borrow an available book by making a request for it
+
+* ### Book
