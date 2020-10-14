@@ -7,6 +7,12 @@ On this page you will find any special terminology and reference sources for thi
 1. Owner: A user who owns a book or books and accept a borrowing request
 2. Borrower: A user who can borrow an available book by making a request for it
 
+* ### User Profile
+> 
+1. User Name: 
+2. Profile Picture: 
+3. Contact Information: 
+
 * ### Book
 > 
 1. Title: 
@@ -22,7 +28,15 @@ On this page you will find any special terminology and reference sources for thi
 3. Borrowed: 
 4. Accepted: 
 
-* ### Owner Lists
+* ### Owner List
 
-* ### Borrower Lists
+* ### Borrower List
+
+* ### View
+> 
+1. Home Page:
+2. Owner Login Page:
+3. Borrower Login Page:
+
+* ### Process
 
