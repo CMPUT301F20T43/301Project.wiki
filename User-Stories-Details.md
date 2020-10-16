@@ -1,51 +1,51 @@
 # User stories detailing rationale below.
 ## Books
-[US 01.01.01](https://github.com/CMPUT301F20T43/301Project/wiki/User-Stories-Details#books-2)
-US 01.02.01
-### US 01.03.01
-### US 01.04.01
-### US 01.05.01
-### US 01.06.01
-### US 01.07.01
+[US 01.01.01](https://github.com/CMPUT301F20T43/301Project/wiki/User-Stories-Details#books-1)
+[US 01.02.01](https://github.com/CMPUT301F20T43/301Project/wiki/User-Stories-Details#books-1)
+[US 01.03.01](https://github.com/CMPUT301F20T43/301Project/wiki/User-Stories-Details#books-1)
+[US 01.04.01](https://github.com/CMPUT301F20T43/301Project/wiki/User-Stories-Details#books-1)
+[US 01.05.01](https://github.com/CMPUT301F20T43/301Project/wiki/User-Stories-Details#books-1)
+[US 01.06.01](https://github.com/CMPUT301F20T43/301Project/wiki/User-Stories-Details#books-1)
+[US 01.07.01](https://github.com/CMPUT301F20T43/301Project/wiki/User-Stories-Details#books-1)
 
 ## User profile
-### US 02.01.01
-### US 02.02.01
-### US 02.03.01
+[US 02.01.01](https://github.com/CMPUT301F20T43/301Project/wiki/User-Stories-Details#user-profile-1)
+[US 02.02.01](https://github.com/CMPUT301F20T43/301Project/wiki/User-Stories-Details#user-profile-1)
+[US 02.03.01](https://github.com/CMPUT301F20T43/301Project/wiki/User-Stories-Details#user-profile-1)
 
 ## Searching
-### US 03.01.01
-### US 03.02.01
+[US 03.01.01](https://github.com/CMPUT301F20T43/301Project/wiki/User-Stories-Details#searching-1)
+[US 03.02.01](https://github.com/CMPUT301F20T43/301Project/wiki/User-Stories-Details#searching-1)
 
 ## Requesting
-### US 04.01.01
-### US 04.02.01
-### US 04.03.01
-### US 04.04.01
+[US 04.01.01](https://github.com/CMPUT301F20T43/301Project/wiki/User-Stories-Details#requesting-1)
+[US 04.02.01](https://github.com/CMPUT301F20T43/301Project/wiki/User-Stories-Details#requesting-1)
+[US 04.03.01](https://github.com/CMPUT301F20T43/301Project/wiki/User-Stories-Details#requesting-1)
+[US 04.04.01](https://github.com/CMPUT301F20T43/301Project/wiki/User-Stories-Details#requesting-1)
 
 ## Accepting
-### US 05.01.01
-### US 05.02.01
-### US 05.03.01
-### US 05.04.01
+[US 05.01.01](https://github.com/CMPUT301F20T43/301Project/wiki/User-Stories-Details#accepting-1)
+[US 05.02.01](https://github.com/CMPUT301F20T43/301Project/wiki/User-Stories-Details#accepting-1)
+[US 05.03.01](https://github.com/CMPUT301F20T43/301Project/wiki/User-Stories-Details#accepting-1)
+[US 05.04.01](https://github.com/CMPUT301F20T43/301Project/wiki/User-Stories-Details#accepting-1)
 
 ## Borrowing
-### US 06.01.01
-### US 06.02.01
-### US 06.03.01
+[US 06.01.01](https://github.com/CMPUT301F20T43/301Project/wiki/User-Stories-Details#borrowing-1)
+[US 06.02.01](https://github.com/CMPUT301F20T43/301Project/wiki/User-Stories-Details#borrowing-1)
+[US 06.03.01](https://github.com/CMPUT301F20T43/301Project/wiki/User-Stories-Details#borrowing-1)
 
 ## Returning
-### US 07.01.01
-### US 07.02.01
+[US 07.01.01](https://github.com/CMPUT301F20T43/301Project/wiki/User-Stories-Details#returning-1)
+[US 07.02.01](https://github.com/CMPUT301F20T43/301Project/wiki/User-Stories-Details#returning-1)
 
 ## Photographs
-### US 08.01.01
-### US 08.02.01
-### US 08.03.01
+[US 08.01.01](https://github.com/CMPUT301F20T43/301Project/wiki/User-Stories-Details#photographs-1)
+[US 08.02.01](https://github.com/CMPUT301F20T43/301Project/wiki/User-Stories-Details#photographs-1)
+[US 08.03.01](https://github.com/CMPUT301F20T43/301Project/wiki/User-Stories-Details#photographs-1)
 
 ## Location
-### US 09.01.01
-### US 09.02.01
+[US 09.01.01](https://github.com/CMPUT301F20T43/301Project/wiki/User-Stories-Details#location-1)
+[US 09.02.01](https://github.com/CMPUT301F20T43/301Project/wiki/User-Stories-Details#location-1)
 
 ## Books
 | User Story ID | Description |
