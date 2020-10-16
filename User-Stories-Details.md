@@ -1,8 +1,7 @@
 # User stories detailing rationale below.
 ## Books
-[US 01.01.01](https://github.com/CMPUT301F20T43/301Project/wiki/User-Stories-Details#books-1)
-
-[US 01.02.01](https://github.com/CMPUT301F20T43/301Project/wiki/User-Stories-Details#books-1)
+* [US 01.01.01](https://github.com/CMPUT301F20T43/301Project/wiki/User-Stories-Details#books-1)
+* [US 01.02.01](https://github.com/CMPUT301F20T43/301Project/wiki/User-Stories-Details#books-1)
 [US 01.03.01](https://github.com/CMPUT301F20T43/301Project/wiki/User-Stories-Details#books-1)
 [US 01.04.01](https://github.com/CMPUT301F20T43/301Project/wiki/User-Stories-Details#books-1)
 [US 01.05.01](https://github.com/CMPUT301F20T43/301Project/wiki/User-Stories-Details#books-1)
