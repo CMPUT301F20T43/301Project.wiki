@@ -1,7 +1,7 @@
 # Planned to Release in Part 3
 | User Story ID | Summary | Completed? |
 | --- | --- | --- |
-| US 01.01.01 | Owner add books | No |
+| [US 01.01.01](https://github.com/CMPUT301F20T43/301Project/wiki/User-Stories-Details#books-1) | Owner add books | No |
 | US 01.03.01 | See the book status | No |
 | US 01.04.01 | Owner view own book | No |
 | US 01.06.01 | Owner view and edit book description | No |
