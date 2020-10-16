@@ -1,4 +1,4 @@
-# User stories detailing rationale below.
+# Planned to Release in Part 3
 | User Story ID | Summary | Completed? |
 | --- | --- | --- |
 | US 01.01.01 | Owner add books | No |
@@ -8,6 +8,7 @@
 | US 01.05.01 | Owner view list of books filtered by status | No |
 | US 01.06.01 | Owner view and edit book description | No |
 | US 01.07.01 | Owner delete books | No |
+
 | US 02.01.01 | Unique profile | No |
 | US 02.02.01 | Edit contact information | No |
 | US 02.03.01 | Retrieve and show profile | No |
