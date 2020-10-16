@@ -1,4 +1,4 @@
-# Part 2
+# User stories detailing rationale below.
 | User Story ID | Summary | Completed? |
 | --- | --- | --- |
 | US 01.01.01 | Owner add books | No |
