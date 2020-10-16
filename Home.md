@@ -18,7 +18,7 @@
 * [Storyboard Sequences](https://github.com/CMPUT301F20T43/301Project/wiki/Storyboard-Sequences)
 * [Object-Oriented Analysis](https://github.com/CMPUT301F20T43/301Project/wiki/UML-Class-Diagram)
 * [Glossary and Information Sources](https://github.com/CMPUT301F20T43/301Project/wiki/Glossary-and-Information-Sources)
-* [Project Timeline Sources](https://github.com/CMPUT301F20T43/301Project/wiki/Backlog-Sources)
+* [Project Timeline](https://github.com/CMPUT301F20T43/301Project/wiki/Project-Timeline)
 
 ## Project Part 3 Deliverables
 * [Work Distribution](https://github.com/CMPUT301F20T43/301Project/wiki/Work-Distribution)
