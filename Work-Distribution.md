@@ -8,7 +8,7 @@
 ### Yulong Zhou (CCID: yulong6)
 * Contributed to the UML
 * Created the user stories details
-* Created the product backlog sources
+* Created the product timeline
 
 ### Ziwei Zhao (CCID: ziwei11)
 * Contributed Storyboard Sequences
