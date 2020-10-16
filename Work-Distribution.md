@@ -7,6 +7,7 @@
 
 ### Yulong Zhou (CCID: yulong6)
 * Contributed to the UML
+* Contributed to product backlog source
 
 ### Ziwei Zhao (CCID: ziwei11)
 * Contributed Storyboard Sequences
