@@ -29,6 +29,8 @@
 
 # Part 3
 ### Weixi Cheng (CCID: weixi)
+* Created Android Studio project
+* Contributed to the UI design
 * 
 
 ### Yulong Zhou (CCID: yulong6)
