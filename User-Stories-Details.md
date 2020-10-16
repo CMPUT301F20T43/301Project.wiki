@@ -46,3 +46,8 @@
 ## Location
 ### US 09.01.01
 ### US 09.02.01
+
+## Books
+| User Story ID | Description |
+| --- | --- |
+| US 01.01.01 | Owner can add a book in "my books", each denoted with a clear, suitable description (at least title, author, and ISBN) |
