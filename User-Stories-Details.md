@@ -48,10 +48,9 @@
 * [US 09.02.01](https://github.com/CMPUT301F20T43/301Project/wiki/User-Stories-Details#location-1)
 
 ## Books
-| User Story ID | Description |
+| User Story ID | Description | Stroy Points | Risk Level |
 | --- | --- |
-| US 01.01.01 | Owner can add a book in "my books", each denoted with a clear,
-                suitable description (at least title, author, and ISBN). |
+| US 01.01.01 | Owner can add a book in "my books", each denoted with a clear,suitable description (at least title, author, and ISBN). | 2 | low |
 | US 01.02.01 | Owner can see the book description by scanning it off the book (at least the ISBN). |
 | US 01.03.01 | Owner or borrower can see the book, which has a status to be one of the available, requested, accepted, or borrowed. |
 | US 01.04.01 | Owner can view a list of all his/her books, books' descriptions, statuses, and current borrowers. |
