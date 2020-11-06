@@ -4,4 +4,4 @@
 
 # Part 3
 ### Version 1
-![uml part3](https://github.com/CMPUT301F20T43/301Project/blob/master/doc/uml.jpg)
+![uml part3](https://github.com/CMPUT301F20T43/301Project/blob/master/doc/301project-1.jpg)
