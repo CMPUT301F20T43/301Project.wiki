@@ -53,6 +53,7 @@
 
 ### Bingran Huang (CCID: bingran1)
 * Contributed to the database
+* Contributed to the UI design
 * Created some of UI mockup descriptions
 
 
