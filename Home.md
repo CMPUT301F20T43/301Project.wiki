@@ -30,6 +30,9 @@
 * [Object-Oriented Analysis](https://github.com/CMPUT301F20T43/301Project/wiki/UML-Class-Diagram)
 
 ## Project Part 4 Deliverables
+* [Project Source Code](https://github.com/CMPUT301F20T43/301Project/tree/master/MobileLibrary)
 * [Work Distribution](https://github.com/CMPUT301F20T43/301Project/wiki/Work-Distribution)
 * [Object-Oriented Analysis](https://github.com/CMPUT301F20T43/301Project/wiki/UML-Class-Diagram)
 * [Project Source Code](https://github.com/CMPUT301F20T43/301Project/tree/master/MobileLibrary)
+* [User Interface Mockups](https://github.com/CMPUT301F20T43/301Project/wiki/User-Interface-Mockups)
+* [Storyboard Sequences](https://github.com/CMPUT301F20T43/301Project/wiki/Storyboard-Sequences)
